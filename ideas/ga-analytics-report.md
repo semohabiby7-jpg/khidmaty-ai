@@ -1,6 +1,6 @@
 # 📊 تقرير Google Analytics — خِدْمَتي AI
 
-**التاريخ:** 2026-11-22 06:02
+**التاريخ:** 2026-12-02 06:03
 **Property ID:** 554298401
 
 ---
@@ -9,10 +9,10 @@
 
 | المؤشر | القيمة |
 |---|---|
-| 👥 المستخدمين | 220 |
-| 🌐 الجلسات | 254 |
-| 📄 مشاهدات الصفحات | 396 |
-| ⏱️ متوسط مدة الجلسة | 105s |
+| 👥 المستخدمين | 218 |
+| 🌐 الجلسات | 268 |
+| 📄 مشاهدات الصفحات | 472 |
+| ⏱️ متوسط مدة الجلسة | 117s |
 | 📊 معدل الارتداد | 0.6% |
 
 ---
@@ -21,21 +21,21 @@
 
 | الصفحة | المشاهدات | المستخدمين |
 |---|---|---|
-| / | 124 | 32 |
-| /services/renew-commercial-register.html | 20 | 20 |
-| /store.html | 18 | 2 |
-| /services/update-insured-data.html | 11 | 7 |
-| /offices.html | 10 | 3 |
-| /services.html | 10 | 8 |
-| /services/insurance-periods-inquiry.html | 10 | 7 |
-| /services/international-license.html | 10 | 9 |
-| /calc.html | 9 | 3 |
-| /maqalat.html | 7 | 3 |
-| /offices/civil/iskndrya/sydy-bshr.html | 6 | 6 |
-| /index.html | 5 | 3 |
-| /services/pension-postal-payment.html | 5 | 3 |
-| /services/vaccination-certificate.html | 5 | 5 |
-| /services/family-record.html | 4 | 3 |
+| / | 121 | 23 |
+| /store.html | 21 | 2 |
+| /calc.html | 16 | 7 |
+| /services.html | 15 | 12 |
+| /offices.html | 12 | 5 |
+| /index.html | 9 | 8 |
+| /services/renew-national-id.html | 7 | 5 |
+| /services/family-record.html | 6 | 5 |
+| /maqalat.html | 5 | 2 |
+| /offices/civil/fywm/fywm-4.html | 5 | 2 |
+| /offices/civil/iskndrya/smwha.html | 5 | 3 |
+| /services/power-of-attorney.html | 5 | 3 |
+| /offices/civil/iskndrya/sydy-bshr.html | 4 | 4 |
+| /offices/traffic/bhyra/shbrakhyt.html | 4 | 2 |
+| /offices/traffic/qlywbya/bnha.html | 4 | 1 |
 
 ---
 
@@ -43,14 +43,14 @@
 
 | المصدر | الجلسات | المستخدمين |
 |---|---|---|
-| (direct) | 143 | 141 |
-| google | 68 | 64 |
-| youtube.com | 25 | 1 |
-| chatgpt.com | 8 | 8 |
-| (not set) | 6 | 3 |
+| (direct) | 208 | 190 |
+| youtube.com | 28 | 1 |
+| chatgpt.com | 10 | 10 |
+| (not set) | 8 | 5 |
+| bing | 7 | 7 |
+| google | 4 | 4 |
 | m.facebook.com | 2 | 2 |
 | aicrawler.store | 1 | 1 |
-| bing | 1 | 1 |
 | facebook.com | 1 | 1 |
 
 ---

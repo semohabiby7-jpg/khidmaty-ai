@@ -1,78 +1,114 @@
 {
-  "timestamp": "2026-12-02T06:03:17.393668",
+  "timestamp": "2026-12-11T06:04:00.383516",
   "property_id": "554298401",
   "totals_30d": [
     {
-      "totalUsers": "218",
-      "sessions": "268",
-      "screenPageViews": "472",
-      "averageSessionDuration": "116.79405709701491",
-      "bounceRate": "0.64552238805970152"
+      "totalUsers": "194",
+      "sessions": "250",
+      "screenPageViews": "485",
+      "averageSessionDuration": "158.82235587600002",
+      "bounceRate": "0.484"
     }
   ],
   "yesterday": [
     {
-      "totalUsers": "16",
-      "sessions": "16",
-      "screenPageViews": "28",
-      "averageSessionDuration": "82.1904576875",
-      "bounceRate": "0.375"
+      "totalUsers": "4",
+      "sessions": "4",
+      "screenPageViews": "8",
+      "averageSessionDuration": "61.2216475",
+      "bounceRate": "0.25"
     }
   ],
   "top_pages": [
     {
       "pagePath": "/",
-      "screenPageViews": "121",
-      "totalUsers": "23",
-      "averageSessionDuration": "181.18638017857143"
+      "screenPageViews": "97",
+      "totalUsers": "21",
+      "averageSessionDuration": "207.62279655555557"
+    },
+    {
+      "pagePath": "/services.html",
+      "screenPageViews": "21",
+      "totalUsers": "16",
+      "averageSessionDuration": "147.38740668421053"
     },
     {
       "pagePath": "/store.html",
       "screenPageViews": "21",
-      "totalUsers": "2",
-      "averageSessionDuration": "413.93590314285711"
-    },
-    {
-      "pagePath": "/calc.html",
-      "screenPageViews": "16",
-      "totalUsers": "7",
-      "averageSessionDuration": "46.58793018181818"
-    },
-    {
-      "pagePath": "/services.html",
-      "screenPageViews": "15",
-      "totalUsers": "12",
-      "averageSessionDuration": "200.21799792307689"
-    },
-    {
-      "pagePath": "/offices.html",
-      "screenPageViews": "12",
-      "totalUsers": "5",
-      "averageSessionDuration": "598.964064"
+      "totalUsers": "4",
+      "averageSessionDuration": "425.83500785714284"
     },
     {
       "pagePath": "/index.html",
-      "screenPageViews": "9",
-      "totalUsers": "8",
-      "averageSessionDuration": "47.570585375"
+      "screenPageViews": "18",
+      "totalUsers": "12",
+      "averageSessionDuration": "106.71876346153846"
     },
     {
       "pagePath": "/services/renew-national-id.html",
-      "screenPageViews": "7",
-      "totalUsers": "5",
-      "averageSessionDuration": "73.857223333333337"
+      "screenPageViews": "13",
+      "totalUsers": "7",
+      "averageSessionDuration": "120.5590874"
+    },
+    {
+      "pagePath": "/calc.html",
+      "screenPageViews": "10",
+      "totalUsers": "7",
+      "averageSessionDuration": "54.803813125"
+    },
+    {
+      "pagePath": "/offices/civil/iskndrya/smwha.html",
+      "screenPageViews": "10",
+      "totalUsers": "7",
+      "averageSessionDuration": "64.617784875"
+    },
+    {
+      "pagePath": "/offices/civil/mnya.html",
+      "screenPageViews": "9",
+      "totalUsers": "4",
+      "averageSessionDuration": "16.809430857142857"
     },
     {
       "pagePath": "/services/family-record.html",
-      "screenPageViews": "6",
+      "screenPageViews": "7",
       "totalUsers": "5",
-      "averageSessionDuration": "137.4277032"
+      "averageSessionDuration": "153.85711783333332"
     },
     {
-      "pagePath": "/maqalat.html",
+      "pagePath": "/services/national-id-card.html",
+      "screenPageViews": "7",
+      "totalUsers": "6",
+      "averageSessionDuration": "42.996418875"
+    },
+    {
+      "pagePath": "/offices.html",
+      "screenPageViews": "6",
+      "totalUsers": "5",
+      "averageSessionDuration": "95.5406668"
+    },
+    {
+      "pagePath": "/services/birth-certificate.html",
+      "screenPageViews": "6",
+      "totalUsers": "5",
+      "averageSessionDuration": "86.14089340000001"
+    },
+    {
+      "pagePath": "/services/civil.html",
+      "screenPageViews": "6",
+      "totalUsers": "4",
+      "averageSessionDuration": "29.034966"
+    },
+    {
+      "pagePath": "/services/power-of-attorney.html",
+      "screenPageViews": "6",
+      "totalUsers": "4",
+      "averageSessionDuration": "162.6509185"
+    },
+    {
+      "pagePath": "/ai-tools-guide.html",
       "screenPageViews": "5",
-      "totalUsers": "2",
-      "averageSessionDuration": "42.9621614"
+      "totalUsers": "5",
+      "averageSessionDuration": "1.9375132000000002"
     },
     {
       "pagePath": "/offices/civil/fywm/fywm-4.html",
@@ -81,123 +117,77 @@
       "averageSessionDuration": "21.3293134"
     },
     {
-      "pagePath": "/offices/civil/iskndrya/smwha.html",
+      "pagePath": "/offices/insurance/qahra/bsatyn.html",
       "screenPageViews": "5",
-      "totalUsers": "3",
-      "averageSessionDuration": "75.26800375"
-    },
-    {
-      "pagePath": "/services/power-of-attorney.html",
-      "screenPageViews": "5",
-      "totalUsers": "3",
-      "averageSessionDuration": "214.18882899999997"
-    },
-    {
-      "pagePath": "/offices/civil/iskndrya/sydy-bshr.html",
-      "screenPageViews": "4",
-      "totalUsers": "4",
-      "averageSessionDuration": "74.36427"
-    },
-    {
-      "pagePath": "/offices/traffic/bhyra/shbrakhyt.html",
-      "screenPageViews": "4",
-      "totalUsers": "2",
-      "averageSessionDuration": "30.6920165"
-    },
-    {
-      "pagePath": "/offices/traffic/qlywbya/bnha.html",
-      "screenPageViews": "4",
       "totalUsers": "1",
-      "averageSessionDuration": "2.139443"
-    },
-    {
-      "pagePath": "/offices/traffic/swys.html",
-      "screenPageViews": "4",
-      "totalUsers": "1",
-      "averageSessionDuration": "51.113173"
-    },
-    {
-      "pagePath": "/services/civil.html",
-      "screenPageViews": "4",
-      "totalUsers": "3",
-      "averageSessionDuration": "22.440781333333334"
+      "averageSessionDuration": "9.7708428"
     },
     {
       "pagePath": "/services/death-certificate.html",
-      "screenPageViews": "4",
+      "screenPageViews": "5",
       "totalUsers": "2",
-      "averageSessionDuration": "251.23197333333329"
+      "averageSessionDuration": "198.595493"
     },
     {
-      "pagePath": "/offices/civil/dqhlya/gmsa.html",
-      "screenPageViews": "3",
-      "totalUsers": "1",
-      "averageSessionDuration": "26.011872"
+      "pagePath": "/services/international-license.html",
+      "screenPageViews": "5",
+      "totalUsers": "2",
+      "averageSessionDuration": "75.5465785"
     },
     {
-      "pagePath": "/offices/civil/dqhlya/mnswra-5.html",
-      "screenPageViews": "3",
-      "totalUsers": "1",
-      "averageSessionDuration": "43.258135666666668"
+      "pagePath": "/maqalat/military-conscription.html",
+      "screenPageViews": "4",
+      "totalUsers": "4",
+      "averageSessionDuration": "54.715354"
     }
   ],
   "traffic_sources": [
     {
       "sessionSource": "(direct)",
-      "sessions": "208",
-      "totalUsers": "190"
+      "sessions": "205",
+      "totalUsers": "169"
     },
     {
       "sessionSource": "youtube.com",
-      "sessions": "28",
+      "sessions": "18",
       "totalUsers": "1"
     },
     {
-      "sessionSource": "chatgpt.com",
+      "sessionSource": "bing",
       "sessions": "10",
       "totalUsers": "10"
     },
     {
+      "sessionSource": "chatgpt.com",
+      "sessions": "9",
+      "totalUsers": "9"
+    },
+    {
       "sessionSource": "(not set)",
-      "sessions": "8",
-      "totalUsers": "5"
-    },
-    {
-      "sessionSource": "bing",
-      "sessions": "7",
-      "totalUsers": "7"
-    },
-    {
-      "sessionSource": "google",
-      "sessions": "4",
+      "sessions": "5",
       "totalUsers": "4"
     },
     {
-      "sessionSource": "m.facebook.com",
+      "sessionSource": "google",
       "sessions": "2",
       "totalUsers": "2"
     },
     {
-      "sessionSource": "aicrawler.store",
-      "sessions": "1",
-      "totalUsers": "1"
-    },
-    {
-      "sessionSource": "facebook.com",
+      "sessionSource": "m.facebook.com",
       "sessions": "1",
       "totalUsers": "1"
     }
   ],
   "devices": [
     {
-      "deviceCategory": "desktop",
-      "sessions": "151",
-      "totalUsers": "126"
+      "deviceCategory": "mobile",
+      "sessions": "199",
+      "totalUsers": "147"
     },
     {
-      "deviceCategory": "mobile",
-      "sessions": "136",
-      "totalUsers": "92"
+      "deviceCategory": "desktop",
+      "sessions": "62",
+      "totalUsers": "47"
     },
     {
       "deviceCategory": "tablet",
@@ -207,46 +197,52 @@
   ],
   "daily_7d": [
     {
-      "date": "20261201",
-      "totalUsers": "16",
-      "sessions": "16",
-      "screenPageViews": "28"
+      "date": "20261211",
+      "totalUsers": "2",
+      "sessions": "2",
+      "screenPageViews": "2"
     },
     {
-      "date": "20261130",
-      "totalUsers": "5",
-      "sessions": "5",
-      "screenPageViews": "7"
+      "date": "20261210",
+      "totalUsers": "4",
+      "sessions": "4",
+      "screenPageViews": "8"
     },
     {
-      "date": "20261129",
-      "totalUsers": "17",
-      "sessions": "22",
-      "screenPageViews": "32"
-    },
-    {
-      "date": "20261128",
-      "totalUsers": "12",
-      "sessions": "13",
-      "screenPageViews": "22"
-    },
-    {
-      "date": "20261127",
+      "date": "20261209",
       "totalUsers": "11",
-      "sessions": "12",
+      "sessions": "11",
       "screenPageViews": "16"
     },
     {
-      "date": "20261126",
-      "totalUsers": "11",
-      "sessions": "13",
-      "screenPageViews": "30"
+      "date": "20261208",
+      "totalUsers": "8",
+      "sessions": "8",
+      "screenPageViews": "22"
     },
     {
-      "date": "20261125",
-      "totalUsers": "13",
+      "date": "20261207",
+      "totalUsers": "14",
       "sessions": "16",
-      "screenPageViews": "32"
+      "screenPageViews": "21"
+    },
+    {
+      "date": "20261206",
+      "totalUsers": "9",
+      "sessions": "10",
+      "screenPageViews": "14"
+    },
+    {
+      "date": "20261205",
+      "totalUsers": "14",
+      "sessions": "16",
+      "screenPageViews": "26"
+    },
+    {
+      "date": "20261204",
+      "totalUsers": "10",
+      "sessions": "11",
+      "screenPageViews": "17"
     }
   ]
 }

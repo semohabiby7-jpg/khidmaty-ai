@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-11",
+  "hares": {
+    "status": "تمام",
+    "pages_checked": 8,
+    "all_200": true,
+    "ssl_days_left": 78,
+    "last_content_days_ago": 10,
+    "security_headers": "0/4",
+    "dead_buttons": 0,
+    "broken_internal_links": 0,
+    "books_need_confirm": 6,
+    "backup_mb": 5.81
+  },
+  "ga_yesterday": {
+    "date": "2026-12-10",
+    "users": 4,
+    "sessions": 4,
+    "views": 8,
+    "new_users": null,
+    "avg_session_s": 61,
+    "bounce": 0.25
+  },
+  "ga_compare_last_week": {
+    "date": "2026-12-03",
+    "users": null,
+    "sessions": null,
+    "views": null,
+    "note": "غير متاح - التقرير بيرجع آخر 7 أيام"
+  },
+  "ga_top3": [
+    {
+      "path": "/",
+      "views": 97
+    },
+    {
+      "path": "/services.html",
+      "views": 21
+    },
+    {
+      "path": "/store.html",
+      "views": 21
+    }
+  ],
+  "supabase_users": null
+}

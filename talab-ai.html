@@ -4,7 +4,17 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
 <title>اكتبلي AI — محرر المستندات الرسمية | خِدْمَتي</title>
+<meta name="description" content="اكتبلي AI من خِدْمَتي: حوّل طلبك أو تظلمتك لصيغة رسمية جاهزة للطباعة وPDF وإرسالها على واتساب — نماذج طلبات وتظلمات حكومية بالعربي في دقايق، مجانًا.">
 <link rel="canonical" href="https://khidmatyai.com/talab-ai.html">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="اكتبلي AI — محرر الطلبات والتظلمات الرسمية | خِدْمَتي">
+<meta property="og:description" content="اكتب طلبك أو تظلمتك بصيغة رسمية جاهزة للطباعة وPDF في دقايق — مجانًا.">
+<meta property="og:url" content="https://khidmatyai.com/talab-ai.html">
+<meta property="og:site_name" content="خِدْمَتي AI">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:image" content="https://khidmatyai.com/assets/brand-logo.jpeg">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0F1E3D">
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
 <style>
@@ -55,6 +65,9 @@ textarea{min-height:120px;line-height:1.9;resize:vertical}
   .legalnote{border:1px solid #999;background:#fff;color:#000}
 }
 </style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"اكتبلي AI — محرر المستندات الرسمية","url":"https://khidmatyai.com/talab-ai.html","applicationCategory":"BusinessApplication","operatingSystem":"Any","inLanguage":"ar-EG","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EGP"},"author":{"@type":"Organization","name":"خِدْمَتي AI","url":"https://khidmatyai.com/"},"description":"محرر يحوّل طلب أو تظلم حكومي إلى صيغة رسمية جاهزة للطباعة وPDF وإرسالها على واتساب."}
+</script>
 </head>
 <body>
 <div class="wrap">
@@ -110,7 +123,9 @@ textarea{min-height:120px;line-height:1.9;resize:vertical}
     <div class="actions nowrap">
       <button class="btn" id="btnCopy">نسخ النص</button>
       <button class="btn" id="btnPrint">طباعة / PDF</button>
+      <button class="btn" id="btnDl">تحميل ملف</button>
       <button class="btn wa" id="btnWa">إرسال واتساب</button>
+      <button class="btn" id="btnShare">مشاركة</button>
       <button class="btn" id="btnSave">حفظ نسخة</button>
     </div>
     <div class="drafts nowrap" id="drafts"></div>
@@ -376,6 +391,27 @@ textarea{min-height:120px;line-height:1.9;resize:vertical}
     function fb(){var ta=document.createElement("textarea");ta.value=txt;document.body.appendChild(ta);ta.select();try{document.execCommand("copy");toast("اتنسخ ✓");}catch(e){toast("حدد النص يدويًا");}document.body.removeChild(ta);}
   });
   $("btnPrint").addEventListener("click",function(){window.print();});
+  $("btnDl").addEventListener("click",function(){
+    var txt=$("paper").value||"";
+    if(!txt.trim()){toast("مفيش مستند بعد");return;}
+    var b=new Blob(["\ufeff"+txt],{type:"text/plain;charset=utf-8"});
+    var a=document.createElement("a");
+    a.href=URL.createObjectURL(b);
+    a.download="طلب-"+today()+".txt";
+    document.body.appendChild(a);a.click();
+    setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},1200);
+    toast("اتحمّل على جهازك ✓");
+  });
+  $("btnShare").addEventListener("click",function(){
+    var txt=$("paper").value||"";
+    if(!txt.trim()){toast("مفيش مستند بعد");return;}
+    if(navigator.share){
+      navigator.share({title:"طلب جاهز — خِدْمَتي",text:txt}).catch(function(){});
+    }else{
+      navigator.clipboard&&navigator.clipboard.writeText(txt);
+      toast("المتصفح مش بيدعم المشاركة — النص اتنسخ");
+    }
+  });
   $("btnWa").addEventListener("click",function(){window.open("https://wa.me/?text="+encodeURIComponent($("paper").value),"_blank");});
 
   var DKEY="khidmaty_talabai_drafts";
@@ -413,6 +449,18 @@ textarea{min-height:120px;line-height:1.9;resize:vertical}
   AUTHORITIES.forEach(function(a){var o=document.createElement("option");o.value=a;o.textContent=a;sel.appendChild(o);});
   sel.value=state.authority;
   renderChips();renderDrafts();
+
+  // تعبئة تلقائية جاية من مدي: ?subject=&story=&auth=&doc=&from=
+  try{
+    var qp=new URLSearchParams(location.search);
+    var qs=qp.get("story")||"", qsub=qp.get("subject")||"", qa=qp.get("auth")||"", qd=qp.get("doc")||"";
+    var changed=false;
+    if(qa && AUTHORITIES.indexOf(qa)>=0){ state.authority=qa; sel.value=qa; changed=true; }
+    if(qd && DOCS.some(function(x){return x.id===qd;})){ state.doc=qd; renderChips(); changed=true; }
+    if(qsub){ state.subject=qsub.slice(0,200); $("subject").value=state.subject; changed=true; }
+    if(qs){ state.story=qs.slice(0,4000); $("story").value=state.story; changed=true; }
+    if(changed){ aiFacts=null; aiSubject=""; save(); toast("اتملّت من مدي — راجعها وكمّلها"); }
+  }catch(e){}
 })();
 </script>
 </body>

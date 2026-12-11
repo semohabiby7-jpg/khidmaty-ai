@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>خِدْمَتي AI | KHADMETY AI - مصلحتك في مكان واحد</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header" id="header">
+        <div class="container header-container">
+            <div class="logo">
+                <div class="logo-icon"><span class="logo-ar">خ</span></div>
+                <div class="logo-text">
+                    <span class="logo-main">خِدْمَتي <span class="logo-ai">AI</span></span>
+                    <span class="logo-sub">مصلحتك في مكان واحد</span>
+                </div>
+            </div>
+            <nav class="nav" id="nav">
+                <a href="#home" class="nav-link active">الرئيسية</a>
+                <a href="#services" class="nav-link">الخدمات</a>
+                <a href="#providers" class="nav-link">مقدمو الخدمات</a>
+                <a href="#about" class="nav-link">عن المنصة</a>
+                <a href="#contact" class="nav-link">تواصل معنا</a>
+            </nav>
+            <div class="header-actions">
+                <button class="btn btn-ghost" onclick="openLogin()">تسجيل الدخول</button>
+                <button class="btn btn-gold" onclick="openSignup()">إنشاء حساب</button>
+                <button class="menu-toggle" id="menuToggle">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-bg"></div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="hero-badge">🇪🇬 منصة مصرية ذكية</span>
+                <h1 class="hero-title">إيه المصلحة اللي<br><span class="gradient-text">عايز تخلصها؟</span></h1>
+                <p class="hero-desc">قولّي محتاج تخلص إيه، وأنا هوجّهك خطوة بخطوة، ولو مش فاضي أجيبلك مقدم خدمة مناسب.</p>
+                <div class="hero-search">
+                    <input type="text" id="heroSearch" placeholder="اكتب طلبك هنا... مثال: عايز أطلع بطاقة ضريبية" class="hero-search-input">
+                    <button class="hero-search-btn" onclick="askAI()"><span>🤖 اسأل خِدْمَتي AI</span></button>
+                </div>
+                <div class="hero-suggestions">
+                    <span class="suggestions-label">تجربة سريعة:</span>
+                    <button class="suggestion-chip" onclick="quickSearch('تجديد رخصة')">تجديد رخصة</button>
+                    <button class="suggestion-chip" onclick="quickSearch('بطاقة ضريبية')">بطاقة ضريبية</button>
+                    <button class="suggestion-chip" onclick="quickSearch('معاش')">معاش</button>
+                    <button class="suggestion-chip" onclick="quickSearch('جواز سفر')">جواز سفر</button>
+                </div>
+                <button class="btn btn-need-help" onclick="needHelp()"><span class="btn-icon">👤</span> محتاج حد يخلصهالي</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="categories" id="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">الخدمات الحكومية</h2>
+                <p class="section-desc">كل الجهات والمصالح الحكومية في مكان واحد</p>
+            </div>
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="🔍 ابحث عن جهة أو خدمة..." class="search-input">
+            </div>
+            <div class="categories-grid" id="servicesGrid"></div>
+        </div>
+    </section>
+
+    <div class="modal-overlay" id="serviceModal">
+        <div class="modal service-modal">
+            <button class="modal-close" onclick="closeModal('serviceModal')">✕</button>
+            <div id="serviceDetails" class="service-details"></div>
+        </div>
+    </div>
+
+    <section class="providers" id="providers">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">مقدمو الخدمات الموثوقون</h2>
+                <p class="section-desc">محامون، محاسبون، مخلصو معاملات والمزيد</p>
+            </div>
+            <div class="providers-cta">
+                <div class="providers-text">
+                    <h3>إنت مقدم خدمة؟</h3>
+                    <p>سجل نفسك ووصل لآلاف العملاء في منطقتك</p>
+                </div>
+                <button class="btn-provider" onclick="openProviderSignup()">سجل كمقدم خدمة ←</button>
+            </div>
+            <div class="provider-cats" style="margin-bottom:30px;">
+                <div class="provider-cat">⚖️ محامي</div>
+                <div class="provider-cat">📊 محاسب</div>
+                <div class="provider-cat">📋 مخلص معاملات</div>
+                <div class="provider-cat">📦 مندوب خدمات</div>
+                <div class="provider-cat">🏢 مكتب خدمات</div>
+                <div class="provider-cat">💰 متخصص ضرائب</div>
+                <div class="provider-cat">👴 متخصص تأمينات</div>
+                <div class="provider-cat">🏛️ تأسيس شركات</div>
+            </div>
+            <div class="providers-grid" id="providersGrid"></div>
+        </div>
+    </section>
+
+    <section class="features" id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">ليه خِدْمَتي AI؟</h2>
+                <p class="section-desc">منصة ذكية تربط المواطن بمقدم الخدمة</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card"><div class="feature-icon">🤖</div><h3>مساعد ذكي</h3><p>AI بيفهم احتياجك ويرشدك خطوة بخطوة</p></div>
+                <div class="feature-card"><div class="feature-icon">🏛️</div><h3>دليل حكومي شامل</h3><p>كل المصالح والجهات في مكان واحد بروابط رسمية</p></div>
+                <div class="feature-card"><div class="feature-icon">👤</div><h3>مقدمو خدمات موثوقون</h3><p>محامين، محاسبين، ومخلصين معاملات</p></div>
+                <div class="feature-card"><div class="feature-icon">⚡</div><h3>سرعة وسهولة</h3><p>خلّص مصلحتك من بيتك بدون طوابير</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="disclaimer"><div class="container"><p>⚠️ خِدْمَتي AI منصة مستقلة وليست جهة حكومية. المعلومات المعروضة لأغراض إرشادية فقط.</p></div></section>
+
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="logo logo-footer">
+                        <div class="logo-icon"><span class="logo-ar">خ</span></div>
+                        <div class="logo-text">
+                            <span class="logo-main">خِدْمَتي <span class="logo-ai">AI</span></span>
+                            <span class="logo-sub">مصلحتك في مكان واحد</span>
+                        </div>
+                    </div>
+                    <p class="footer-desc">منصة مصرية ذكية تربط المواطن بمقدم الخدمة باستخدام الذكاء الاصطناعي.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>روابط سريعة</h4>
+                    <a href="#home">الرئيسية</a>
+                    <a href="#services">الخدمات</a>
+                    <a href="#providers">مقدمو الخدمات</a>
+                    <a href="#about">عن المنصة</a>
+                </div>
+                <div class="footer-col">
+                    <h4>تواصل معنا</h4>
+                    <a href="#">📧 info@khadmaty.ai</a>
+                    <a href="#">📞 19XXX</a>
+                    <a href="#">📍 القاهرة، مصر</a>
+                </div>
+            </div>
+            <div class="footer-bottom"><p>© 2024 خِدْمَتي AI | جميع الحقوق محفوظة</p></div>
+        </div>
+    </footer>
+
+    <div class="modal-overlay" id="loginModal">
+        <div class="modal">
+            <button class="modal-close" onclick="closeLogin()">✕</button>
+            <h2 class="modal-title">تسجيل الدخول</h2>
+            <form class="auth-form" onsubmit="handleLogin(event)">
+                <input type="tel" placeholder="رقم الموبايل" required>
+                <input type="password" placeholder="كلمة المرور" required>
+                <button type="submit" class="btn btn-gold btn-full">دخول</button>
+                <p class="auth-switch">مش عندك حساب؟ <a href="#" onclick="closeLogin(); openSignup()">أنشئ حساب</a></p>
+            </form>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="registerModal">
+        <div class="modal">
+            <button class="modal-close" onclick="closeSignup()">✕</button>
+            <h2 class="modal-title">إنشاء حساب جديد</h2>
+            <div class="role-selector">
+                <button type="button" class="role-btn active" onclick="selectRole('citizen')">👤 مواطن</button>
+                <button type="button" class="role-btn" onclick="selectRole('provider')">🧑‍💼 مقدم خدمة</button>
+            </div>
+            <form class="auth-form" onsubmit="handleRegister(event)">
+                <input type="text" placeholder="الاسم الكامل" required>
+                <input type="tel" placeholder="رقم الموبايل" required>
+                <select required>
+                    <option value="">اختر المحافظة</option>
+                    <option>القاهرة</option><option>الجيزة</option><option>الإسكندرية</option>
+                    <option>الشرقية</option><option>الدقهلية</option>
+                </select>
+                <input type="password" placeholder="كلمة المرور" required>
+                <input type="password" placeholder="تأكيد كلمة المرور" required>
+                <button type="submit" class="btn btn-gold btn-full">إنشاء الحساب</button>
+                <p class="auth-switch">عندك حساب؟ <a href="#" onclick="closeSignup(); openLogin()">سجل دخول</a></p>
+            </form>
+        </div>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+
+    <!-- Provider Signup Modal -->
+    <div class="modal-overlay" id="providerModal">
+        <div class="modal modal-lg">
+            <button class="modal-close" onclick="closeProviderSignup()">✕</button>
+            <h2 class="modal-title">تسجيل مقدم خدمة</h2>
+            <p>سجل بياناتك ووصل لعملاء أكثر</p>
+            <form class="auth-form" onsubmit="return handleProviderSignup(event)">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>الاسم / اسم المكتب</label>
+                        <input type="text" placeholder="اسمك أو اسم المكتب" required>
+                    </div>
+                    <div class="form-group">
+                        <label>نوع النشاط</label>
+                        <select required>
+                            <option value="">اختر النوع</option>
+                            <option>محاسب</option>
+                            <option>محامي</option>
+                            <option>مخلص معاملات</option>
+                            <option>مندوب خدمات</option>
+                            <option>مكتب خدمات</option>
+                            <option>متخصص ضرائب</option>
+                            <option>متخصص تأمينات</option>
+                            <option>متخصص تأسيس شركات</option>
+                            <option>متخصص مرور</option>
+                            <option>متخصص توثيق</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>المحافظة</label>
+                        <select required>
+                            <option value="">اختر المحافظة</option>
+                            <option>القاهرة</option>
+                            <option>الجيزة</option>
+                            <option>الإسكندرية</option>
+                            <option>الشرقية</option>
+                            <option>الدقهلية</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>رقم التليفون</label>
+                        <input type="tel" placeholder="01XXXXXXXXX" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>الخدمات اللي بتقدمها</label>
+                    <textarea placeholder="اكتب الخدمات" rows="3"></textarea>
+                </div>
+                <div class="form-group">
+                    <label>رقم واتساب</label>
+                    <input type="tel" placeholder="01XXXXXXXXX">
+                </div>
+                <button type="submit" class="btn-submit">سجل كمقدم خدمة</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- AI Chat Widget -->
+    <div class="chat-widget" id="chatWidget">
+        <button class="chat-toggle" onclick="toggleChat()">🤖</button>
+        <div class="chat-box" id="chatBox">
+            <div class="chat-header">
+                <div class="chat-title">
+                    <span class="chat-avatar">🤖</span>
+                    <div>
+                        <strong>خِدْمَتي AI</strong>
+                        <small>مساعدك الذكي</small>
+                    </div>
+                </div>
+                <button class="chat-close" onclick="toggleChat()">✕</button>
+            </div>
+            <div class="chat-messages" id="chatMessages">
+                <div class="chat-msg bot">ولا يهمك ❤️ قولّي محتاج تخلص إيه وأنا هوجّهك خطوة بخطوة.</div>
+            </div>
+            <div class="chat-input">
+                <input type="text" id="chatInput" placeholder="اكتب طلبك هنا..." onkeypress="if(event.key==='Enter') sendChat()">
+                <button onclick="sendChat()">إرسال</button>
+            </div>
+        </div>
+    </div>
+
+<script src="madi-widget.js?v=1" defer></script>
+</body>
+</html>

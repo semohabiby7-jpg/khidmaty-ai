@@ -18,7 +18,7 @@ body{font-family:Cairo,sans-serif;background:#ffffff;color:var(--text);line-heig
 .book{max-width:780px;margin:0 auto;padding:0 20px}
 .page{min-height:100vh;padding:50px 0 30px;position:relative;page-break-after:always}
 .page-num{position:absolute;bottom:18px;left:50%;transform:translateX(-50%);font-size:12px;color:var(--text-l);font-weight:600;letter-spacing:2px}
-h1.chapter{font-size:clamp(28px,5vw,40px);font-weight:900;line-height:1.3;margin-bottom:24px}
+h1h2.chapter{margin-top:0}.chapter{font-size:clamp(28px,5vw,40px);font-weight:900;line-height:1.3;margin-bottom:24px}
 h1.chapter .gold{color:var(--gold)}
 h2.sec{font-size:22px;font-weight:800;color:var(--gold);margin:28px 0 14px;line-height:1.4}
 h3.sub{font-size:18px;font-weight:800;color:#1a2438;margin:22px 0 10px}
@@ -67,12 +67,14 @@ table.cmp .num{color:var(--gold);font-weight:800}
 .divider{height:2px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:30px 0;border-radius:2px}
 .chap-tag{display:inline-block;font-size:12px;font-weight:800;letter-spacing:1px;background:rgba(184,134,11,.16);border:1px solid rgba(184,134,11,.45);color:var(--gold);padding:5px 14px;border-radius:20px;margin-bottom:14px}
 @media print{.book{max-width:none}.page{page-break-after:always;min-height:auto;padding:20px 0}.page:last-child{page-break-after:auto}}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
 </style>
 
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Book", "name": "الدليل البصري لأدوات الذكاء الاصطناعي 2026 — نسخة الفهرس", "description": "فهرس كتاب الدليل البصري لأدوات الذكاء الاصطناعي 2026 وأبوابه الرئيسية.", "inLanguage": "ar", "author": {"@type": "Person", "name": "Mohamed Ismail"}, "publisher": {"@type": "Organization", "name": "خِدْمَتي AI", "url": "https://khidmatyai.com/"}, "url": "https://khidmatyai.com/book-ai-tools-light.html", "bookFormat": "https://schema.org/EBook"}</script>
 </head>
 <body>
 <div class="book">
+<h1 class="sr-only">الدليل البصري لأدوات الذكاء الاصطناعي 2026</h1>
 
 <!-- صفحة الغلاف -->
 <div class="page" style="padding:0;background:#0a1730;min-height:100vh;position:relative;text-align:center">
@@ -82,7 +84,7 @@ table.cmp .num{color:var(--gold);font-weight:800}
 
 <!-- فهرس المحتويات -->
 <div class="page">
-  <h1 class="chapter">فهرس <span class="gold">المحتويات</span></h1>
+  <h2 class="chapter">فهرس <span class="gold">المحتويات</span></h2>
   <ul class="toc-list">
     <li><span class="ttitle">المقدمة — ليه هذا الدليل؟</span><span class="tpage">3</span></li>
     <li><span class="ttitle">الفصل الأول: إيه هو الذكاء الاصطناعي؟</span><span class="tpage">6</span></li>
@@ -103,7 +105,7 @@ table.cmp .num{color:var(--gold);font-weight:800}
 <!-- المقدمة -->
 <div class="page">
   <span class="chap-tag">المقدمة</span>
-  <h1 class="chapter">ليه هذا <span class="gold">الدليل؟</span></h1>
+  <h2 class="chapter">ليه هذا <span class="gold">الدليل؟</span></h2>
   <p class="lead">في أواخر 2022، اتفتح باب ما اتقفلش. ChatGPT طلع للناس، وفي شهرين وصل 100 مليون مستخدم — أسرع تطبيق في تاريخ البشرية. ومن ساعتها، العالم اتقسم لـ«قبل AI» و«بعد AI».</p>
   <p>المشكلة إن الأدوات كترت جدًا. كل أسبوع أداة جديدة، كل شهر ثورة جديدة، وكل سنة المنظور بيتغير تمامًا. اللي كان معجزة في 2023 بقى عادي في 2024، واللي كان خيالي في 2024 بقى أساسي في 2025. وفي 2026، السوق بقى متشبع ومتنوع — وفيه أداة لكل حاجة، بس مفيش حد بيعرف يميّز بينهم.</p>
 
@@ -159,7 +161,7 @@ table.cmp .num{color:var(--gold);font-weight:800}
 <!-- الفصل 1: إيه هو AI -->
 <div class="page">
   <span class="chap-tag">الفصل الأول</span>
-  <h1 class="chapter">إيه هو <span class="gold">الذكاء الاصطناعي؟</span></h1>
+  <h2 class="chapter">إيه هو <span class="gold">الذكاء الاصطناعي؟</span></h2>
   <p class="lead">الذكاء الاصطناعي مش سحر. مش عقل إلكتروني بيشتغل لوحده. ده برنامج اتعلم من كميات هائلة من البيانات إنه يكتشف أنماط، ويولّد محتوى جديد شبه اللي اتعلّم منه.</p>
 
   <h2 class="sec">التعريف البسيط</h2>
@@ -245,7 +247,7 @@ table.cmp .num{color:var(--gold);font-weight:800}
 <!-- الفصل 2: المشهد الحالي 2026 -->
 <div class="page">
   <span class="chap-tag">الفصل الثاني</span>
-  <h1 class="chapter">المشهد <span class="gold">الحالي 2026</span></h1>
+  <h2 class="chapter">المشهد <span class="gold">الحالي 2026</span></h2>
   <p class="lead">وصلنا لمرحلة ما عادش فيها شك: الذكاء الاصطناعي بقى جزء من حياة الناس العاديين، مش بس المبرمجين والشركات. الأرقام بتقول كل حاجة.</p>
   <figure style="margin:22px 0 8px;text-align:center"><img src="market.webp" alt="إنفوجرافيك: المشهد العام لأدوات AI وحصص السوق في 2026" style="width:100%;max-width:560px;border-radius:12px;border:1px solid var(--border);box-shadow:0 4px 16px rgba(20,36,66,.1)"><figcaption style="font-size:12px;color:var(--text-l);margin-top:8px;font-weight:700">إنفوجرافيك: المشهد العام لأدوات AI وحصص السوق في 2026</figcaption></figure>
 
@@ -348,7 +350,7 @@ table.cmp .num{color:var(--gold);font-weight:800}
 <!-- الفصل 3: محركات النصوص -->
 <div class="page">
   <span class="chap-tag">الفصل الثالث</span>
-  <h1 class="chapter">محركات <span class="gold">النصوص والمحادثة</span></h1>
+  <h2 class="chapter">محركات <span class="gold">النصوص والمحادثة</span></h2>
   <p class="lead">دي الفئة الأم. 95٪ من سوق AI بترتبط بيها. كل الأدوات اللي بترد على أسئلتك وتكتب معاك — هنا هتلاقيها مفصلة: نقاط قوتها، ضعفها، إحصائياتها، واللي بتتميز فيه.</p>
 
   <h2 class="sec">مين في السوق؟</h2>
@@ -707,7 +709,7 @@ table.cmp .num{color:var(--gold);font-weight:800}
 <!-- الفصل 4: مولدات الصور -->
 <div class="page">
   <span class="chap-tag">الفصل الرابع</span>
-  <h1 class="chapter">مولدات <span class="gold">الصور بالـAI</span></h1>
+  <h2 class="chapter">مولدات <span class="gold">الصور بالـAI</span></h2>
   <p class="lead">دي الفئة اللي وضعت AI على خريطة المرة الأولى. Midjourney في 2022 خلى الناس تكتشف إن AI يقدر يرسم. من ساعتها، السوق اتغير — بس لسه فيه 3 لاعبين أساسيين.</p>
 
   <h2 class="sec">مين في السوق؟</h2>
@@ -877,7 +879,7 @@ table.cmp .num{color:var(--gold);font-weight:800}
 <!-- الفصل 5: المساعدون البرمجيون -->
 <div class="page">
   <span class="chap-tag">الفصل الخامس</span>
-  <h1 class="chapter">المساعدون <span class="gold">البرمجيون</span></h1>
+  <h2 class="chapter">المساعدون <span class="gold">البرمجيون</span></h2>
   <p class="lead">الفئة اللي غيرت البرمجة. من ساعة ما GitHub Copilot طلع، المبرمج اللي ما بيستخدمهوش بقى زي الكاتب اللي بيستخدم قلم رصاص بدل الكمبيوتر. هنا أسرع فئة في النمو.</p>
 
   <h2 class="sec">اللاعبون</h2>
@@ -997,7 +999,7 @@ table.cmp .num{color:var(--gold);font-weight:800}
 <!-- الفصل 6: فئات صاعدة -->
 <div class="page">
   <span class="chap-tag">الفصل السادس</span>
-  <h1 class="chapter">فئات <span class="gold">صاعدة</span></h1>
+  <h2 class="chapter">فئات <span class="gold">صاعدة</span></h2>
   <p class="lead">محركات النصوص والصور بقت ناضجة. لكن في فئتين في صعود سريع جدًا: الصوت والفيديو. دي اللي هتشكل مستقبل AI في السنين الجاية.</p>
 
   <h2 class="sec">1. Suno — AI بيغني</h2>
@@ -1080,7 +1082,7 @@ table.cmp .num{color:var(--gold);font-weight:800}
 <!-- الفصل 7: الخط الزمني -->
 <div class="page">
   <span class="chap-tag">الفصل السابع</span>
-  <h1 class="chapter">خط زمني <span class="gold">لثورة AI</span></h1>
+  <h2 class="chapter">خط زمني <span class="gold">لثورة AI</span></h2>
   <p class="lead">من إطلاق ChatGPT لقمة المنافسة في 4 سنين — إزاي تغيّر العالم في أقل من فترة رئاسة أمريكية واحدة.</p>
   <figure style="margin:22px 0 8px;text-align:center"><img src="timeline.webp" alt="خط زمني بصري: محطات ثورة AI من 2022 لـ2026" style="width:100%;max-width:600px;border-radius:12px;border:1px solid var(--border);box-shadow:0 4px 16px rgba(20,36,66,.1)"><figcaption style="font-size:12px;color:var(--text-l);margin-top:8px;font-weight:700">خط زمني بصري: محطات ثورة AI من 2022 لـ2026</figcaption></figure>
 
@@ -1142,7 +1144,7 @@ table.cmp .num{color:var(--gold);font-weight:800}
 <!-- الفصل 8: دليل الاختيار -->
 <div class="page">
   <span class="chap-tag">الفصل الثامن</span>
-  <h1 class="chapter">دليل <span class="gold">اختيار الأداة</span></h1>
+  <h2 class="chapter">دليل <span class="gold">اختيار الأداة</span></h2>
   <p class="lead">مش عارف تختار إيه؟ ده الفصل اللي هيرد على كل أسئلتك. حسب احتياجك — إيه الأداة المناسبة ليك؟</p>
   <figure style="margin:22px 0 8px;text-align:center"><img src="tree.webp" alt="شجرة فئات الأدوات: من احتياجك للنوع للأداة المناسبة" style="width:100%;max-width:480px;border-radius:12px;border:1px solid var(--border);box-shadow:0 4px 16px rgba(20,36,66,.1)"><figcaption style="font-size:12px;color:var(--text-l);margin-top:8px;font-weight:700">شجرة فئات الأدوات: من احتياجك للنوع للأداة المناسبة</figcaption></figure>
 
@@ -1223,7 +1225,7 @@ table.cmp .num{color:var(--gold);font-weight:800}
 <!-- الفصل 9: Prompt Engineering -->
 <div class="page">
   <span class="chap-tag">الفصل التاسع</span>
-  <h1 class="chapter">Prompt Engineering<br><span class="gold">فن الحوار مع AI</span></h1>
+  <h2 class="chapter">Prompt Engineering<br><span class="gold">فن الحوار مع AI</span></h2>
   <p class="lead">الأداة واحدة. اللي بيفرّق هو إزاي بتسأل. ده الفصل اللي هيغيّر طريقة استخدامك لـAI تمامًا.</p>
 
   <h2 class="sec">ليه الـPrompt مهم؟</h2>
@@ -1308,7 +1310,7 @@ table.cmp .num{color:var(--gold);font-weight:800}
 <!-- الفصل 10: المستقبل -->
 <div class="page">
   <span class="chap-tag">الفصل العاشر</span>
-  <h1 class="chapter">مستقبل <span class="gold">الذكاء الاصطناعي</span></h1>
+  <h2 class="chapter">مستقبل <span class="gold">الذكاء الاصطناعي</span></h2>
   <p class="lead">مين عارف إيه هيحصل؟ بس فيه اتجاهات واضحة بنشوفها دلوقتي. خلينا نخمّن بذكاء.</p>
 
   <h2 class="sec">الـ5 اتجاهات اللي شايفينها</h2>
@@ -1358,7 +1360,7 @@ table.cmp .num{color:var(--gold);font-weight:800}
 <!-- الخاتمة + المصادر -->
 <div class="page">
   <span class="chap-tag">الخاتمة</span>
-  <h1 class="chapter">الخاتمة <span class="gold">والمصادر</span></h1>
+  <h2 class="chapter">الخاتمة <span class="gold">والمصادر</span></h2>
   <p class="lead">وصلنا لآخر الكتاب. أتمنى إنك خرجت بفهم واضح لأدوات AI، ومقدر تختار اللي يناسبك بثقة.</p>
 
   <h2 class="sec">ملخص الكتاب في 5 نقاط</h2>

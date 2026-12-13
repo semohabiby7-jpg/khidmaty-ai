@@ -1,6 +1,6 @@
 # 📊 تقرير Google Analytics — خِدْمَتي AI
 
-**التاريخ:** 2026-12-11 06:04
+**التاريخ:** 2026-12-13 08:20
 **Property ID:** 554298401
 
 ---
@@ -9,10 +9,10 @@
 
 | المؤشر | القيمة |
 |---|---|
-| 👥 المستخدمين | 194 |
-| 🌐 الجلسات | 250 |
-| 📄 مشاهدات الصفحات | 485 |
-| ⏱️ متوسط مدة الجلسة | 159s |
+| 👥 المستخدمين | 205 |
+| 🌐 الجلسات | 262 |
+| 📄 مشاهدات الصفحات | 499 |
+| ⏱️ متوسط مدة الجلسة | 151s |
 | 📊 معدل الارتداد | 0.5% |
 
 ---
@@ -21,21 +21,21 @@
 
 | الصفحة | المشاهدات | المستخدمين |
 |---|---|---|
-| / | 97 | 21 |
+| / | 83 | 20 |
 | /services.html | 21 | 16 |
 | /store.html | 21 | 4 |
-| /index.html | 18 | 12 |
-| /services/renew-national-id.html | 13 | 7 |
+| /index.html | 20 | 13 |
+| /services/renew-national-id.html | 14 | 8 |
+| /offices/civil/iskndrya/smwha.html | 11 | 8 |
 | /calc.html | 10 | 7 |
-| /offices/civil/iskndrya/smwha.html | 10 | 7 |
 | /offices/civil/mnya.html | 9 | 4 |
+| /offices/civil/qahra/slam.html | 8 | 4 |
+| /offices.html | 7 | 6 |
+| /services/civil.html | 7 | 5 |
 | /services/family-record.html | 7 | 5 |
 | /services/national-id-card.html | 7 | 6 |
-| /offices.html | 6 | 5 |
+| /offices/civil/ghrbya/tnta-3.html | 6 | 3 |
 | /services/birth-certificate.html | 6 | 5 |
-| /services/civil.html | 6 | 4 |
-| /services/power-of-attorney.html | 6 | 4 |
-| /ai-tools-guide.html | 5 | 5 |
 
 ---
 
@@ -43,12 +43,12 @@
 
 | المصدر | الجلسات | المستخدمين |
 |---|---|---|
-| (direct) | 205 | 169 |
-| youtube.com | 18 | 1 |
-| bing | 10 | 10 |
-| chatgpt.com | 9 | 9 |
-| (not set) | 5 | 4 |
-| google | 2 | 2 |
+| (direct) | 216 | 177 |
+| youtube.com | 17 | 1 |
+| bing | 13 | 13 |
+| chatgpt.com | 10 | 10 |
+| (not set) | 4 | 4 |
+| google | 1 | 1 |
 | m.facebook.com | 1 | 1 |
 
 ---

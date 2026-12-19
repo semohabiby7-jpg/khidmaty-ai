@@ -36,6 +36,12 @@ body{font-family:Cairo,sans-serif;background:#0F1E3D;color:#e8eef8;margin:0;padd
 .search{max-width:520px;margin:0 auto;position:relative}
 .search input{width:100%;background:#162847;border:1px solid #1e3556;color:#fff;padding:12px 18px;border-radius:30px;font-size:15px;font-family:Cairo,sans-serif;outline:none}
 .search input:focus{border-color:#e6c258;box-shadow:0 0 0 3px rgba(230,194,88,.12)}
+.suggest{position:absolute;top:calc(100% + 6px);right:0;left:0;z-index:60;background:#0d1a33;border:1px solid #1e3556;border-radius:16px;overflow:hidden;box-shadow:0 12px 30px rgba(0,0,0,.35);text-align:right}
+.suggest[hidden]{display:none}
+.suggest a{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:11px 16px;color:#fff;text-decoration:none;font-size:13.5px;line-height:1.7;border-bottom:1px solid rgba(255,255,255,.06)}
+.suggest a:last-child{border-bottom:0}
+.suggest a:hover,.suggest a.on{background:rgba(230,194,88,.12);color:#e6c258}
+.suggest .scat{flex:0 0 auto;font-size:11px;color:#8ea0c4}
 .wrap{max-width:860px;margin:14px auto 40px;padding:0 16px}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:9px}
 .tile{background:linear-gradient(145deg,#162847,#0d1a33);border:1px solid #1e3556;border-radius:14px;padding:14px 13px;cursor:pointer;font-family:Cairo,sans-serif;color:#fff;text-align:right;display:flex;align-items:center;gap:10px;transition:.15s;min-width:0}
@@ -89,7 +95,7 @@ body{font-family:Cairo,sans-serif;background:#0F1E3D;color:#e8eef8;margin:0;padd
 <div class="hero">
   <h1>دليل الخدمات الحكومية في مصر</h1>
   <p>١٠٠ دليل: ٨٧ خدمة على ١٣ تصنيف — اضغط التصنيف تفتح خدماته في نفس الصفحة، أو اكتب اسم الخدمة ووصلها في ثانية.</p>
-  <div class="search"><input type="search" id="q" placeholder="🔍 ابحث: بطاقة، جواز، معاش، توكيل..." aria-label="بحث في الخدمات" autocomplete="off"></div>
+  <div class="search"><input type="search" id="q" placeholder="🔍 ابحث: بطاقة، جواز، معاش، توكيل..." aria-label="بحث في الخدمات" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="suggest" aria-autocomplete="list"><div class="suggest" id="suggest" role="listbox" aria-label="اقتراحات الخدمات" hidden></div></div>
 </div>
 
 <div data-doc-checker="1" style="max-width:760px;margin:0 auto 18px;padding:0 16px">
@@ -190,8 +196,39 @@ function closePanel(){
   panel.hidden=true; grid.hidden=false;
   history.replaceState(null,'',location.pathname);
 }
+const suggest=document.getElementById('suggest');
+function normAr(v){return String(v||'').toLowerCase().replace(/[\u064B-\u0652\u0640]/g,'').replace(/[أإآا]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').trim();}
+const FLAT=[]; CATS.forEach(c=>c.s.forEach(s=>FLAT.push({u:s.u,t:s.t,cat:c.n})));
+let sugHits=[], sugIdx=-1;
+function markSug(){suggest.querySelectorAll('a').forEach((a,i)=>a.classList.toggle('on',i===sugIdx));}
+function renderSuggest(term){
+  const t=normAr(term);
+  suggest.innerHTML=''; sugIdx=-1;
+  if(t.length<2){suggest.hidden=true; sugHits=[]; q.setAttribute('aria-expanded','false'); return;}
+  sugHits=FLAT.filter(s=>normAr(s.t).includes(t)).slice(0,6);
+  if(!sugHits.length){suggest.hidden=true; q.setAttribute('aria-expanded','false'); return;}
+  sugHits.forEach((s,i)=>{
+    const a=document.createElement('a');
+    a.href=s.u; a.setAttribute('role','option'); a.dataset.i=String(i);
+    const sp=document.createElement('span'); sp.textContent=s.t; a.appendChild(sp);
+    const cat=document.createElement('span'); cat.className='scat'; cat.textContent=s.cat; a.appendChild(cat);
+    a.addEventListener('mouseenter',()=>{sugIdx=i; markSug();});
+    suggest.appendChild(a);
+  });
+  suggest.hidden=false; q.setAttribute('aria-expanded','true');
+}
+q.addEventListener('keydown',e=>{
+  if(suggest.hidden) return;
+  if(e.key==='ArrowDown'){e.preventDefault(); sugIdx=(sugIdx+1)%sugHits.length; markSug();}
+  else if(e.key==='ArrowUp'){e.preventDefault(); sugIdx=(sugIdx-1+sugHits.length)%sugHits.length; markSug();}
+  else if(e.key==='Enter'&&sugIdx>=0){e.preventDefault(); location.href=sugHits[sugIdx].u;}
+  else if(e.key==='Escape'){suggest.hidden=true; q.setAttribute('aria-expanded','false');}
+});
+q.addEventListener('blur',()=>{setTimeout(()=>{suggest.hidden=true; q.setAttribute('aria-expanded','false');},150);});
+q.addEventListener('focus',()=>{if(q.value.trim().length>=2) renderSuggest(q.value);});
 q.addEventListener('input',()=>{
   const term=q.value.trim();
+  renderSuggest(term);
   if(!term){results.hidden=true;grid.hidden=panel.hidden?false:grid.hidden;hint.textContent='';if(!panel.hidden){}return;}
   panel.hidden=true; grid.hidden=true; results.hidden=false;
   const t=term.toLowerCase();

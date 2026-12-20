@@ -1,30 +1,30 @@
 {
-  "timestamp": "2026-12-19T18:50:16.388095",
+  "timestamp": "2026-12-20T06:04:38.723708",
   "property_id": "554298401",
   "totals_30d": [
     {
-      "totalUsers": "235",
-      "sessions": "292",
-      "screenPageViews": "544",
-      "averageSessionDuration": "138.8714569691781",
-      "bounceRate": "0.47945205479452052"
+      "totalUsers": "239",
+      "sessions": "298",
+      "screenPageViews": "552",
+      "averageSessionDuration": "136.67295219127516",
+      "bounceRate": "0.48322147651006714"
     }
   ],
   "yesterday": [
     {
-      "totalUsers": "5",
-      "sessions": "5",
-      "screenPageViews": "10",
-      "averageSessionDuration": "292.6975916",
-      "bounceRate": "0.2"
+      "totalUsers": "10",
+      "sessions": "12",
+      "screenPageViews": "16",
+      "averageSessionDuration": "18.517975",
+      "bounceRate": "0.66666666666666663"
     }
   ],
   "top_pages": [
     {
       "pagePath": "/",
-      "screenPageViews": "63",
+      "screenPageViews": "64",
       "totalUsers": "22",
-      "averageSessionDuration": "134.10463051282051"
+      "averageSessionDuration": "130.75201475"
     },
     {
       "pagePath": "/index.html",
@@ -75,22 +75,22 @@
       "averageSessionDuration": "61.805191777777772"
     },
     {
+      "pagePath": "/services/national-id-card.html",
+      "screenPageViews": "11",
+      "totalUsers": "8",
+      "averageSessionDuration": "36.190215"
+    },
+    {
       "pagePath": "/offices/civil/mnya.html",
       "screenPageViews": "9",
       "totalUsers": "4",
       "averageSessionDuration": "16.809430857142857"
     },
     {
-      "pagePath": "/services/national-id-card.html",
-      "screenPageViews": "8",
-      "totalUsers": "7",
-      "averageSessionDuration": "43.654966"
-    },
-    {
       "pagePath": "/offices.html",
-      "screenPageViews": "7",
-      "totalUsers": "7",
-      "averageSessionDuration": "68.367541285714282"
+      "screenPageViews": "8",
+      "totalUsers": "8",
+      "averageSessionDuration": "62.53421"
     },
     {
       "pagePath": "/services/civil.html",
@@ -144,8 +144,8 @@
   "traffic_sources": [
     {
       "sessionSource": "(direct)",
-      "sessions": "244",
-      "totalUsers": "202"
+      "sessions": "250",
+      "totalUsers": "207"
     },
     {
       "sessionSource": "bing",
@@ -159,18 +159,13 @@
     },
     {
       "sessionSource": "youtube.com",
-      "sessions": "12",
+      "sessions": "13",
       "totalUsers": "1"
     },
     {
       "sessionSource": "(not set)",
-      "sessions": "4",
-      "totalUsers": "4"
-    },
-    {
-      "sessionSource": "google",
-      "sessions": "1",
-      "totalUsers": "1"
+      "sessions": "5",
+      "totalUsers": "5"
     },
     {
       "sessionSource": "m.facebook.com",
@@ -181,12 +176,12 @@
   "devices": [
     {
       "deviceCategory": "mobile",
-      "sessions": "232",
-      "totalUsers": "180"
+      "sessions": "237",
+      "totalUsers": "184"
     },
     {
       "deviceCategory": "desktop",
-      "sessions": "66",
+      "sessions": "67",
       "totalUsers": "56"
     },
     {
@@ -198,9 +193,9 @@
   "daily_7d": [
     {
       "date": "20261219",
-      "totalUsers": "5",
-      "sessions": "5",
-      "screenPageViews": "6"
+      "totalUsers": "10",
+      "sessions": "12",
+      "screenPageViews": "16"
     },
     {
       "date": "20261218",
@@ -237,12 +232,6 @@
       "totalUsers": "4",
       "sessions": "4",
       "screenPageViews": "4"
-    },
-    {
-      "date": "20261212",
-      "totalUsers": "9",
-      "sessions": "11",
-      "screenPageViews": "19"
     }
   ]
 }
